@@ -1,0 +1,59 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\LENOVO-PC\AppData\Local\Programs\Python\Python310\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\LENOVO-PC\Netra
+plugins: anyio-3.7.1
+collecting ... collected 40 items
+
+tests/test_bar_chart.py::test_bar_chart_seed_determinism[easy] PASSED    [  2%]
+tests/test_bar_chart.py::test_bar_chart_seed_determinism[medium] PASSED  [  5%]
+tests/test_bar_chart.py::test_bar_chart_seed_determinism[hard] PASSED    [  7%]
+tests/test_bar_chart.py::test_bar_chart_validation_passes_generated_tasks[easy] PASSED [ 10%]
+tests/test_bar_chart.py::test_bar_chart_validation_passes_generated_tasks[medium] PASSED [ 12%]
+tests/test_bar_chart.py::test_bar_chart_validation_passes_generated_tasks[hard] PASSED [ 15%]
+tests/test_bar_chart.py::test_validator_rejects_corrupted_answer PASSED  [ 17%]
+tests/test_bar_chart.py::test_validator_rejects_ambiguous_tie_and_threshold PASSED [ 20%]
+tests/test_bar_chart.py::test_validator_rejects_unreadable_blank_image PASSED [ 22%]
+tests/test_bar_chart.py::test_answer_normalization_and_cache PASSED      [ 25%]
+tests/test_bar_chart.py::test_end_to_end_pipeline_mock PASSED            [ 27%]
+tests/test_evaluator_and_report.py::test_openrouter_rejects_non_free_model PASSED [ 30%]
+tests/test_evaluator_and_report.py::test_report_separates_api_errors_from_wrong_answers PASSED [ 32%]
+tests/test_security_dashboard.py::test_security_dashboard_determinism[easy] PASSED [ 35%]
+tests/test_security_dashboard.py::test_security_dashboard_determinism[medium] PASSED [ 37%]
+tests/test_security_dashboard.py::test_security_dashboard_determinism[hard] PASSED [ 40%]
+tests/test_security_dashboard.py::test_security_dashboard_validation_passes[easy] PASSED [ 42%]
+tests/test_security_dashboard.py::test_security_dashboard_validation_passes[medium] PASSED [ 45%]
+tests/test_security_dashboard.py::test_security_dashboard_validation_passes[hard] PASSED [ 47%]
+tests/test_security_dashboard.py::test_security_dashboard_rejects_corrupted_answer_and_tie PASSED [ 50%]
+tests/test_security_dashboard.py::test_security_dashboard_rejects_blank_image PASSED [ 52%]
+tests/test_security_dashboard.py::test_pipeline_all_four_families_mock PASSED [ 55%]
+tests/test_shape_and_spatial.py::test_seed_determinism[easy-shape_counting] PASSED [ 57%]
+tests/test_shape_and_spatial.py::test_seed_determinism[easy-spatial_relations] PASSED [ 60%]
+tests/test_shape_and_spatial.py::test_seed_determinism[medium-shape_counting] PASSED [ 62%]
+tests/test_shape_and_spatial.py::test_seed_determinism[medium-spatial_relations] PASSED [ 65%]
+tests/test_shape_and_spatial.py::test_seed_determinism[hard-shape_counting] PASSED [ 67%]
+tests/test_shape_and_spatial.py::test_seed_determinism[hard-spatial_relations] PASSED [ 70%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[easy-shape_counting] PASSED [ 72%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[easy-spatial_relations] PASSED [ 75%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[medium-shape_counting] PASSED [ 77%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[medium-spatial_relations] PASSED [ 80%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[hard-shape_counting] PASSED [ 82%]
+tests/test_shape_and_spatial.py::test_validation_passes_generated_tasks[hard-spatial_relations] PASSED [ 85%]
+tests/test_shape_and_spatial.py::test_shape_counting_rejects_corrupted_answer_and_overlap PASSED [ 87%]
+tests/test_shape_and_spatial.py::test_shape_counting_rejects_most_common_tie PASSED [ 90%]
+tests/test_shape_and_spatial.py::test_spatial_relations_rejects_ambiguous_separation_and_duplicate_labels PASSED [ 92%]
+tests/test_shape_and_spatial.py::test_spatial_relations_rejects_unreadable_blank_image PASSED [ 95%]
+tests/test_shape_and_spatial.py::test_cross_process_hashseed_determinism PASSED [ 97%]
+tests/test_shape_and_spatial.py::test_pipeline_three_families_18_tasks_mock PASSED [100%]
+
+============================= 40 passed in 8.82s ==============================
+
+=== Visual Task Factory Summary ===
+Families       : bar_chart, shape_counting, spatial_relations, security_dashboard
+Tasks validated: 24 (rejected: 0)
+Mode           : LIVE API
+  - google-ai-studio/gemini-3.5-flash-lite: 87.5% (21/24 answered; wrong=3, api_errors=0, total=24)
+  - openrouter/nvidia/nemotron-3.5-super-vl:free: 87.5% (21/24 answered; wrong=3, api_errors=0, total=24)
+Tasks JSONL    : outputs\tasks.jsonl
+Eval JSONL     : outputs\eval_results.jsonl
+HTML Report    : outputs\report.html

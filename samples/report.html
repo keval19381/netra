@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Netra: Visual Task Factory — Evaluation Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 28px; background: #f8fafc; color: #0f172a; }
+  .container { max-width: 1180px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 28px; }
+  h2 { margin-top: 28px; font-size: 20px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  .subtitle { color: #475569; margin-bottom: 18px; font-size: 14px; }
+  .banner-mock { background: #fef3c7; border: 2px solid #f59e0b; color: #92400e; padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+  .card-label { font-size: 13px; color: #475569; margin-bottom: 6px; }
+  .card-value { font-size: 21px; font-weight: 700; }
+  .card-sub { font-size: 12px; color: #64748b; margin-top: 6px; }
+  .badge { font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; margin-left: 4px; vertical-align: middle; }
+  .badge-mock { background: #fde68a; color: #92400e; }
+  .badge-live { background: #dcfce7; color: #166534; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; margin-bottom: 16px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+  th { background: #f1f5f9; font-weight: 600; }
+  .fail-card { display: flex; flex-wrap: wrap; gap: 16px; background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+  .fail-img-wrap { flex: 0 0 320px; }
+  .fail-img-wrap img { width: 100%; height: auto; border: 1px solid #cbd5e1; border-radius: 6px; }
+  .fail-meta { flex: 1 1 360px; font-size: 14px; }
+  .fail-meta p { margin: 6px 0; }
+  .fail-head { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .tag { background: #e2e8f0; color: #1e293b; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .model-tag { background: #dbeafe; color: #1e40af; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+  code.bad { background: #fee2e2; color: #991b1b; }
+  .err { color: #b91c1c; font-size: 13px; margin-top: 6px; }
+  .muted { color: #64748b; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Netra: Visual Task Factory — Evaluation Report</h1>
+  <div class="subtitle">Generated 2026-12-05 10:46 UTC · Validated tasks: 24/24 (Rejected: 0)</div>
+  
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-label">Validated Tasks</div>
+      <div class="card-value">24 / 24</div>
+      <div class="card-sub">Rejected during validation: 0</div>
+    </div>
+    
+            <div class="card">
+                <div class="card-label">google-ai-studio/gemini-3.5-flash-lite <span class="badge badge-live">LIVE</span></div>
+                <div class="card-value" style="color:#15803d">87.5% (21/24)</div>
+                <div class="card-sub">Correct: 21 · Wrong: 3 · API Errors: 0 · Total: 24</div>
+            </div>
+            
+            <div class="card">
+                <div class="card-label">openrouter/nvidia/nemotron-3.5-super-vl:free <span class="badge badge-live">LIVE</span></div>
+                <div class="card-value" style="color:#15803d">87.5% (21/24)</div>
+                <div class="card-sub">Correct: 21 · Wrong: 3 · API Errors: 0 · Total: 24</div>
+            </div>
+            
+  </div>
+
+  <svg viewBox="0 0 860 300" width="100%" style="max-width:860px;background:#fff;border:1px solid #e2e8f0;border-radius:10px;display:block;margin-bottom:18px;" xmlns="http://www.w3.org/2000/svg">
+<text x="20" y="26" font-size="14" font-weight="700" fill="#0f172a">Accuracy (%) by Family &amp; Model (excluding API errors)</text>
+<rect x="466" y="14" width="12" height="12" rx="2" fill="#2563eb" />
+<text x="483" y="24" font-size="11" fill="#334155">google-ai-studio/gemin…</text>
+<rect x="651" y="14" width="12" height="12" rx="2" fill="#16a34a" />
+<text x="668" y="24" font-size="11" fill="#334155">openrouter/nvidia/nemo…</text>
+<line x1="60" y1="244.0" x2="836" y2="244.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="52" y="248.0" font-size="11" text-anchor="end" fill="#64748b">0%</text>
+<line x1="60" y1="194.5" x2="836" y2="194.5" stroke="#e2e8f0" stroke-width="1" />
+<text x="52" y="198.5" font-size="11" text-anchor="end" fill="#64748b">25%</text>
+<line x1="60" y1="145.0" x2="836" y2="145.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="52" y="149.0" font-size="11" text-anchor="end" fill="#64748b">50%</text>
+<line x1="60" y1="95.5" x2="836" y2="95.5" stroke="#e2e8f0" stroke-width="1" />
+<text x="52" y="99.5" font-size="11" text-anchor="end" fill="#64748b">75%</text>
+<line x1="60" y1="46.0" x2="836" y2="46.0" stroke="#e2e8f0" stroke-width="1" />
+<text x="52" y="50.0" font-size="11" text-anchor="end" fill="#64748b">100%</text>
+<line x1="60" y1="244" x2="836" y2="244" stroke="#334155" stroke-width="1.5" />
+<rect x="97.6" y="70.8" width="38.0" height="173.2" rx="3" fill="#2563eb" />
+<text x="116.6" y="66.8" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">88%</text>
+<rect x="139.6" y="70.8" width="38.0" height="173.2" rx="3" fill="#16a34a" />
+<text x="158.6" y="66.8" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">88%</text>
+<text x="137.6" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="#1e293b">Overall</text>
+<rect x="252.8" y="46.0" width="38.0" height="198.0" rx="3" fill="#2563eb" />
+<text x="271.8" y="56.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">100%</text>
+<rect x="294.8" y="112.0" width="38.0" height="132.0" rx="3" fill="#16a34a" />
+<text x="313.8" y="108.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">67%</text>
+<text x="292.8" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="#1e293b">bar_chart</text>
+<rect x="408.0" y="112.0" width="38.0" height="132.0" rx="3" fill="#2563eb" />
+<text x="427.0" y="108.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">67%</text>
+<rect x="450.0" y="79.0" width="38.0" height="165.0" rx="3" fill="#16a34a" />
+<text x="469.0" y="75.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">83%</text>
+<text x="448.0" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="#1e293b">shape_counting</text>
+<rect x="563.2" y="79.0" width="38.0" height="165.0" rx="3" fill="#2563eb" />
+<text x="582.2" y="75.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">83%</text>
+<rect x="605.2" y="46.0" width="38.0" height="198.0" rx="3" fill="#16a34a" />
+<text x="624.2" y="56.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">100%</text>
+<text x="603.2" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="#1e293b">spatial_relations</text>
+<rect x="718.4" y="46.0" width="38.0" height="198.0" rx="3" fill="#2563eb" />
+<text x="737.4" y="56.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">100%</text>
+<rect x="760.4" y="46.0" width="38.0" height="198.0" rx="3" fill="#16a34a" />
+<text x="779.4" y="56.0" font-size="10" font-weight="600" text-anchor="middle" fill="#1e293b">100%</text>
+<text x="758.4" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="#1e293b">security_dashboard</text>
+</svg>
+
+  <h2>Accuracy by Family</h2>
+  <table>
+    <thead><tr><th>Family</th><th>google-ai-studio/gemini-3.5-flash-lite</th><th>openrouter/nvidia/nemotron-3.5-super-vl:free</th></tr></thead>
+    <tbody><tr><td><strong>bar_chart</strong></td><td style="color:#15803d;font-weight:600">100.0% (6/6)</td><td style="color:#b45309;font-weight:600">66.7% (4/6)</td></tr>
+<tr><td><strong>shape_counting</strong></td><td style="color:#b45309;font-weight:600">66.7% (4/6)</td><td style="color:#15803d;font-weight:600">83.3% (5/6)</td></tr>
+<tr><td><strong>spatial_relations</strong></td><td style="color:#15803d;font-weight:600">83.3% (5/6)</td><td style="color:#15803d;font-weight:600">100.0% (6/6)</td></tr>
+<tr><td><strong>security_dashboard</strong></td><td style="color:#15803d;font-weight:600">100.0% (6/6)</td><td style="color:#15803d;font-weight:600">100.0% (6/6)</td></tr></tbody>
+  </table>
+
+  <h2>Accuracy by Difficulty</h2>
+  <table>
+    <thead><tr><th>Difficulty</th><th>google-ai-studio/gemini-3.5-flash-lite</th><th>openrouter/nvidia/nemotron-3.5-super-vl:free</th></tr></thead>
+    <tbody><tr><td><strong>easy</strong></td><td style="color:#15803d;font-weight:600">87.5% (7/8)</td><td style="color:#15803d;font-weight:600">87.5% (7/8)</td></tr>
+<tr><td><strong>medium</strong></td><td style="color:#15803d;font-weight:600">100.0% (8/8)</td><td style="color:#15803d;font-weight:600">87.5% (7/8)</td></tr>
+<tr><td><strong>hard</strong></td><td style="color:#b45309;font-weight:600">75.0% (6/8)</td><td style="color:#15803d;font-weight:600">87.5% (7/8)</td></tr></tbody>
+  </table>
+
+  <h2>Accuracy by Family × Difficulty</h2>
+  <table>
+    <thead><tr><th>Family</th><th>Difficulty</th><th>google-ai-studio/gemini-3.5-flash-lite</th><th>openrouter/nvidia/nemotron-3.5-super-vl:free</th></tr></thead>
+    <tbody><tr><td>bar_chart</td><td>easy</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>bar_chart</td><td>medium</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td></tr><tr><td>bar_chart</td><td>hard</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td></tr><tr><td>shape_counting</td><td>easy</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td></tr><tr><td>shape_counting</td><td>medium</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>shape_counting</td><td>hard</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>spatial_relations</td><td>easy</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>spatial_relations</td><td>medium</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>spatial_relations</td><td>hard</td><td style="color:#b45309;font-weight:600">50.0% (1/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>security_dashboard</td><td>easy</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>security_dashboard</td><td>medium</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr><tr><td>security_dashboard</td><td>hard</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td><td style="color:#15803d;font-weight:600">100.0% (2/2)</td></tr></tbody>
+  </table>
+
+  <h2>Wrong Answer Examples (showing up to 30)</h2>
+  
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/shape_counting_easy_002_s107.png" alt="shape_counting_easy_002_s107" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">shape_counting_easy_002_s107</span>
+                            <span class="tag">shape_counting</span>
+                            <span class="tag">easy</span>
+                            <span class="tag model-tag">google-ai-studio/gemini-3.5-flash-lite</span>
+                        </div>
+                        <p><strong>Question:</strong> How many squares are in the image?</p>
+                        <p><strong>Expected Answer:</strong> <code>1</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">4</code></p>
+                        <p><strong>Raw Output:</strong> <code>4</code></p>
+                        
+                    </div>
+                </div>
+                
+
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/shape_counting_hard_002_s111.png" alt="shape_counting_hard_002_s111" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">shape_counting_hard_002_s111</span>
+                            <span class="tag">shape_counting</span>
+                            <span class="tag">hard</span>
+                            <span class="tag model-tag">google-ai-studio/gemini-3.5-flash-lite</span>
+                        </div>
+                        <p><strong>Question:</strong> How many more diamonds are there than triangles?</p>
+                        <p><strong>Expected Answer:</strong> <code>5</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">4</code></p>
+                        <p><strong>Raw Output:</strong> <code>4</code></p>
+                        
+                    </div>
+                </div>
+                
+
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/spatial_relations_hard_001_s116.png" alt="spatial_relations_hard_001_s116" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">spatial_relations_hard_001_s116</span>
+                            <span class="tag">spatial_relations</span>
+                            <span class="tag">hard</span>
+                            <span class="tag model-tag">google-ai-studio/gemini-3.5-flash-lite</span>
+                        </div>
+                        <p><strong>Question:</strong> How many objects are both above and to the left of the purple circle?</p>
+                        <p><strong>Expected Answer:</strong> <code>0</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">1</code></p>
+                        <p><strong>Raw Output:</strong> <code>1</code></p>
+                        
+                    </div>
+                </div>
+                
+
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/bar_chart_medium_001_s102.png" alt="bar_chart_medium_001_s102" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">bar_chart_medium_001_s102</span>
+                            <span class="tag">bar_chart</span>
+                            <span class="tag">medium</span>
+                            <span class="tag model-tag">openrouter/nvidia/nemotron-3.5-super-vl:free</span>
+                        </div>
+                        <p><strong>Question:</strong> What is the value of Cherries?</p>
+                        <p><strong>Expected Answer:</strong> <code>15</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">16</code></p>
+                        <p><strong>Raw Output:</strong> <code>16</code></p>
+                        
+                    </div>
+                </div>
+                
+
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/bar_chart_hard_002_s105.png" alt="bar_chart_hard_002_s105" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">bar_chart_hard_002_s105</span>
+                            <span class="tag">bar_chart</span>
+                            <span class="tag">hard</span>
+                            <span class="tag model-tag">openrouter/nvidia/nemotron-3.5-super-vl:free</span>
+                        </div>
+                        <p><strong>Question:</strong> What is the sum of Biology and Physics?</p>
+                        <p><strong>Expected Answer:</strong> <code>175</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">177</code></p>
+                        <p><strong>Raw Output:</strong> <code>177</code></p>
+                        
+                    </div>
+                </div>
+                
+
+                <div class="fail-card">
+                    <div class="fail-img-wrap">
+                        <img src="images/shape_counting_easy_002_s107.png" alt="shape_counting_easy_002_s107" loading="lazy" />
+                    </div>
+                    <div class="fail-meta">
+                        <div class="fail-head">
+                            <span class="tag">shape_counting_easy_002_s107</span>
+                            <span class="tag">shape_counting</span>
+                            <span class="tag">easy</span>
+                            <span class="tag model-tag">openrouter/nvidia/nemotron-3.5-super-vl:free</span>
+                        </div>
+                        <p><strong>Question:</strong> How many squares are in the image?</p>
+                        <p><strong>Expected Answer:</strong> <code>1</code></p>
+                        <p><strong>Model Answer:</strong> <code class="bad">4</code></p>
+                        <p><strong>Raw Output:</strong> <code>4</code></p>
+                        
+                    </div>
+                </div>
+                
+
+  <h2>API Error Examples (counted separately from wrong answers)</h2>
+  <p class="muted">No api errors recorded.</p>
+</div>
+</body>
+</html>
